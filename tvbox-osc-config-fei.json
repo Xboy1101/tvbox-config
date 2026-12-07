@@ -836,15 +836,9 @@
  ],
  "lives": [
   {
-   "name": "央视",
+   "name": "央视卫视",
    "type": 0,
-   "url": "https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/cctv-stable.txt",
-   "playerType": 2
-  },
-  {
-   "name": "卫视",
-   "type": 0,
-   "url": "https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/weishi-stable.txt",
+   "url": "https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/live-stable.txt",
    "playerType": 2
   },
   {
@@ -865,5 +859,5 @@
  ],
  "wallpaper": "https://动态壁纸.饭.eu.org/",
  "version": 20261207,
- "updated_at": "2026-12-07 07:50"
+ "updated_at": "2026-12-07 08:05"
 }
