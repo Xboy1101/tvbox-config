@@ -948,42 +948,6 @@
       "ext": "https://www.nntv.in/api.php/v1.vod"
     },
     {
-      "key": "哔哩视频",
-      "name": "📺哔哩 • 视频📺",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "changeable": 0,
-      "ext": {
-        "n": "哔哩视频",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.433
-      }
-    },
-    {
-      "key": "哔哩合集",
-      "name": "🅱哔哩 • 合集🅱",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.433
-      },
-      "ext": {
-        "n": "哔哩合集",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      }
-    },
-    {
       "key": "随机美女",
       "name": "💃 随机 • 美女 💃",
       "type": 3,
@@ -991,63 +955,6 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 0
-    },
-    {
-      "key": "抖音精选",
-      "name": "🎵抖音 • 精选🎵",
-      "type": 3,
-      "api": "csp_DouyinV2",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "ext": {
-        "n": "抖音精选",
-        "mode": "jx",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/douyin_cookie.txt"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 0.75
-      }
-    },
-    {
-      "key": "抖音直播",
-      "name": "📺抖音 • 直播📺",
-      "type": 3,
-      "api": "csp_DouyinLive",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "ext": {
-        "n": "抖音直播",
-        "mode": "live",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/douyin_cookie.txt"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.6
-      }
-    },
-    {
-      "key": "我的抖音",
-      "name": "👤抖音 • 我的👤",
-      "type": 3,
-      "api": "csp_DouyinMine",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "ext": {
-        "n": "我的抖音",
-        "mode": "mine",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/douyin_cookie.txt"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 0.75
-      }
     },
     {
       "key": "csp_XYQHiker_短剧五五",
@@ -1542,91 +1449,6 @@
       "searchable": 0
     },
     {
-      "key": "哔哩哔哩音乐",
-      "name": "🎵哔哩 • 音乐🎵",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "n": "哔哩音乐",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.618
-      }
-    },
-    {
-      "key": "哔哩哔哩听书",
-      "name": "📕哔哩 • 听书📕",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "n": "哔哩听书",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.618
-      }
-    },
-    {
-      "key": "哔哩哔哩相声",
-      "name": "🎤哔哩 • 相声🎤",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "n": "哔哩相声",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.618
-      }
-    },
-    {
-      "key": "哔哩哔哩小品",
-      "name": "🎪哔哩 • 小品🎪",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "n": "哔哩小品",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.618
-      }
-    },
-    {
-      "key": "哔哩哔哩戏曲",
-      "name": "🎎哔哩 • 戏曲🎎",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "n": "哔哩戏曲",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.618
-      }
-    },
-    {
       "key": "急救教学",
       "name": "🚑急救 • 教学🚑",
       "type": 3,
@@ -1841,8 +1663,8 @@
     "哔 哩 哔 哩"
   ],
   "wallpaper": "https://动态壁纸.饭.eu.org/",
-  "version": "20261208-spider-xb",
-  "updated_at": "2026-12-08 16:30",
+  "version": "20261208-nologin",
+  "updated_at": "2026-12-08 18:22",
   "rules": [
     {
       "name": "农民",
