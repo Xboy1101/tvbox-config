@@ -349,6 +349,15 @@
       "api": "https://gitee.com/xiaobainiubi666/vip/raw/main/xsa/py/爱听音乐.py"
     },
     {
+      "key": "画世界",
+      "name": "🎬画世界 • 影视🎬",
+      "type": 3,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "api": "https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/huashijie.py"
+    },
+    {
       "key": "豆瓣",
       "name": "🐮小白免费分享 • Q群595262500🐮",
       "type": 3,
