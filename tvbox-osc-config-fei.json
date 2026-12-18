@@ -1533,84 +1533,9 @@
  ],
  "lives": [
   {
-   "name": "央视卫视",
+   "name": "直播聚合",
    "type": 0,
-   "url": "https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/live-stable.txt",
-   "playerType": 2
-  },
-  {
-   "api": "https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/yangshipin.py",
-   "ext": {},
-   "name": "央视频"
-  },
-  {
-   "name": "小白畅看",
-   "type": 0,
-   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xiaobaizhibo/-666/refs/heads/main/ZB.txt",
-   "ua": "okhttp/3.15",
-   "timeout": 10,
-   "playerType": 2
-  },
-  {
-   "name": "虎牙一起看",
-   "type": 0,
-   "url": "https://sub.ottiptv.cc/huyayqk.m3u",
-   "ua": "okHttp/Mod-1.4.0.0",
-   "timeout": 10,
-   "playerType": 2
-  },
-  {
-   "name": "斗鱼一起看",
-   "type": 0,
-   "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
-   "ua": "okHttp/Mod-1.4.0.0",
-   "timeout": 10,
-   "playerType": 2
-  },
-  {
-   "name": "B站直播",
-   "type": 0,
-   "url": "https://sub.ottiptv.cc/bililive.m3u",
-   "ua": "okHttp/Mod-1.4.0.0",
-   "timeout": 10,
-   "playerType": 2
-  },
-  {
-   "name": "YY轮播",
-   "type": 0,
-   "url": "https://sub.ottiptv.cc/yylunbo.m3u",
-   "ua": "okHttp/Mod-1.4.0.0",
-   "timeout": 10,
-   "playerType": 2
-  },
-  {
-   "name": "央视卫视-amygo",
-   "type": 0,
-   "url": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/TVLives_v2.m3u",
-   "ua": "okhttp/3.15",
-   "timeout": 10,
-   "playerType": 2
-  },
-  {
-   "name": "直播聚合-junhong",
-   "type": 0,
-   "url": "https://cdn.jsdelivr.net/gh/junhong044/tvbox-ysc-config@main/output/live.txt",
-   "ua": "okhttp/3.15",
-   "timeout": 10,
-   "playerType": 2
-  },
-  {
-   "name": "实测精选-lhw",
-   "type": 0,
-   "url": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/iptv_verified.m3u",
-   "ua": "okhttp/3.15",
-   "timeout": 10,
-   "playerType": 2
-  },
-  {
-   "name": "直播稳定-lhw",
-   "type": 0,
-   "url": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/iptv_own.m3u",
+   "url": "https://cdn.jsdelivr.net/gh/Xboy1101/tvbox-config@main/live-all.m3u",
    "ua": "okhttp/3.15",
    "timeout": 10,
    "playerType": 2
