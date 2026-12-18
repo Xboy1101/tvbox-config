@@ -1427,3 +1427,725 @@ https://liveout.btzx.com.cn/62ds9e/yil08g.m3u8
 http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001312/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 group-title="直播稳定-lhw",山东教育卫视
 http://39.134.66.66/PLTV/88888888/224/3221225558/index.m3u8
+#EXTINF:-1 group-title="星河综合直播",CCTV1
+http://173.208.212.130:8181/720p/cctv1.m3u8
+#EXTINF:-1 group-title="星河综合直播",CCTV1
+http://139.227.221.147:9901/tsfile/live/0001_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",CCTV2
+http://173.208.212.130:8181/720p/cctv2.m3u8
+#EXTINF:-1 group-title="星河综合直播",CCTV2
+http://139.227.221.147:9901/tsfile/live/0002_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",CCTV3
+http://173.208.212.130:8181/720p/cctv3.m3u8
+#EXTINF:-1 group-title="星河综合直播",CCTV3
+http://139.227.221.147:9901/tsfile/live/0003_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",CCTV4
+http://173.208.212.130:8181/720p/cctv4.m3u8
+#EXTINF:-1 group-title="星河综合直播",CCTV4
+http://139.227.221.147:9901/tsfile/live/0004_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",CCTV5
+http://173.208.212.130:8181/720p/cctv5.m3u8
+#EXTINF:-1 group-title="星河综合直播",CCTV5
+http://139.227.221.147:9901/tsfile/live/0005_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",CCTV5+
+http://173.208.212.130:8181/720p/cctv5p.m3u8
+#EXTINF:-1 group-title="星河综合直播",CCTV6
+http://173.208.212.130:8181/720p/cctv6.m3u8
+#EXTINF:-1 group-title="星河综合直播",CCTV6
+http://139.227.221.147:9901/tsfile/live/0006_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",CCTV7
+http://173.208.212.130:8181/720p/cctv7.m3u8
+#EXTINF:-1 group-title="星河综合直播",CCTV7
+http://139.227.221.147:9901/tsfile/live/0007_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",CCTV8
+http://173.208.212.130:8181/720p/cctv8.m3u8
+#EXTINF:-1 group-title="星河综合直播",CCTV8
+http://139.227.221.147:9901/tsfile/live/0008_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",CCTV9
+http://173.208.212.130:8181/720p/cctv9.m3u8
+#EXTINF:-1 group-title="星河综合直播",CCTV9
+http://139.227.221.147:9901/tsfile/live/0009_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",CCTV10
+http://173.208.212.130:8181/720p/cctv10.m3u8
+#EXTINF:-1 group-title="星河综合直播",CCTV10
+http://139.227.221.147:9901/tsfile/live/0010_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",CCTV11
+http://173.208.212.130:8181/720p/cctv11.m3u8
+#EXTINF:-1 group-title="星河综合直播",CCTV11
+http://139.227.221.147:9901/tsfile/live/0011_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",CCTV12
+http://173.208.212.130:8181/720p/cctv12.m3u8
+#EXTINF:-1 group-title="星河综合直播",CCTV12
+http://139.227.221.147:9901/tsfile/live/0012_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",CCTV13
+http://173.208.212.130:8181/720p/cctv13.m3u8
+#EXTINF:-1 group-title="星河综合直播",CCTV13
+http://139.227.221.147:9901/tsfile/live/0013_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",东南卫视
+http://139.227.221.147:9901/tsfile/live/0137_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",东方卫视
+http://173.208.212.130:8181/720p/dfws.m3u8
+#EXTINF:-1 group-title="星河综合直播",东方卫视
+http://139.227.221.147:9901/tsfile/live/0107_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",北京卫视
+http://173.208.212.130:8181/720p/bjws.m3u8
+#EXTINF:-1 group-title="星河综合直播",北京卫视
+http://139.227.221.147:9901/tsfile/live/0122_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",天津卫视
+http://173.208.212.130:8181/720p/tjws.m3u8
+#EXTINF:-1 group-title="星河综合直播",天津卫视
+http://139.227.221.147:9901/tsfile/live/0135_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",安徽卫视
+http://173.208.212.130:8181/720p/ahws.m3u8
+#EXTINF:-1 group-title="星河综合直播",安徽卫视
+http://139.227.221.147:9901/tsfile/live/0130_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",山东卫视
+http://173.208.212.130:8181/720p/sdws.m3u8
+#EXTINF:-1 group-title="星河综合直播",山东卫视
+http://139.227.221.147:9901/tsfile/live/0131_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",广东卫视
+http://173.208.212.130:8181/720p/gdws.m3u8
+#EXTINF:-1 group-title="星河综合直播",广东卫视
+http://139.227.221.147:9901/tsfile/live/0125_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",旅游卫视
+http://139.227.221.147:9901/tsfile/live/0114_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",江苏卫视
+http://173.208.212.130:8181/720p/jsws.m3u8
+#EXTINF:-1 group-title="星河综合直播",江苏卫视
+http://139.227.221.147:9901/tsfile/live/0127_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",河北卫视
+http://173.208.212.130:8181/720p/hews.m3u8
+#EXTINF:-1 group-title="星河综合直播",河北卫视
+http://139.227.221.147:9901/tsfile/live/0117_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",河南卫视
+http://173.208.212.130:8181/720p/haws.m3u8
+#EXTINF:-1 group-title="星河综合直播",浙江卫视
+http://173.208.212.130:8181/720p/zjws.m3u8
+#EXTINF:-1 group-title="星河综合直播",浙江卫视
+http://139.227.221.147:9901/tsfile/live/0124_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",深圳卫视
+http://173.208.212.130:8181/720p/szws.m3u8
+#EXTINF:-1 group-title="星河综合直播",深圳卫视
+http://139.227.221.147:9901/tsfile/live/0126_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",湖北卫视
+http://139.227.221.147:9901/tsfile/live/0132_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",湖南卫视
+http://173.208.212.130:8181/720p/hnws.m3u8
+#EXTINF:-1 group-title="星河综合直播",湖南卫视
+http://139.227.221.147:9901/tsfile/live/0128_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",辽宁卫视
+http://139.227.221.147:9901/tsfile/live/0121_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="星河综合直播",重庆卫视
+http://139.227.221.147:9901/tsfile/live/0142_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="Guovin直播",CCTV-1
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd
+#EXTINF:-1 group-title="Guovin直播",CCTV-1
+http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="Guovin直播",CCTV-1
+http://74.91.26.218:82/live/cctv1hd.m3u8
+#EXTINF:-1 group-title="Guovin直播",CCTV-1
+http://198.204.228.26/live/cctv1hd.m3u8
+#EXTINF:-1 group-title="Guovin直播",CCTV-2
+http://bztv.tvbus.cc:8081/cdnlive/cctv2.m3u8
+#EXTINF:-1 group-title="Guovin直播",CCTV-2
+http://198.204.228.26/live/cctv2hd.m3u8
+#EXTINF:-1 group-title="Guovin直播",CCTV-2
+http://107.150.60.122/live/cctv2hd.m3u8
+#EXTINF:-1 group-title="Guovin直播",CCTV-3
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd
+#EXTINF:-1 group-title="Guovin直播",CCTV-3
+http://74.91.26.218:82/live/cctv3hd.m3u8
+#EXTINF:-1 group-title="Guovin直播",CCTV-3
+http://112.30.73.119:229/tsfile/live/0003_2.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="Guovin直播",CCTV-4
+http://207.56.13.146:81/cdnlive/cctv4.m3u8
+#EXTINF:-1 group-title="Guovin直播",CCTV-4
+http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub
+#EXTINF:-1 group-title="Guovin直播",CCTV-5
+http://207.56.13.146:81/cdnlive/cctv5.m3u8
+#EXTINF:-1 group-title="Guovin直播",CCTV-5
+http://112.30.73.119:9901/tsfile/live/0005_2.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="Guovin直播",CCTV-5
+http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
+#EXTINF:-1 group-title="Guovin直播",CCTV-5
+http://iptv.huuc.edu.cn/hls/cctv5hd.m3u8
+#EXTINF:-1 group-title="Guovin直播",CCTV-6
+http://69.30.245.50/live/cctv6.m3u8
+#EXTINF:-1 group-title="Guovin直播",CCTV-6
+http://74.91.26.218:82/live/cctv6hd.m3u8
+#EXTINF:-1 group-title="Guovin直播",CCTV-6
+http://198.204.228.26/live/cctv6hd.m3u8
+#EXTINF:-1 group-title="Guovin直播",CCTV-6
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd
+#EXTINF:-1 group-title="Guovin直播",CCTV-7
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd
+#EXTINF:-1 group-title="Guovin直播",CCTV-7
+http://207.56.13.146:81/cdnlive/cctv7.m3u8
+#EXTINF:-1 group-title="Guovin直播",CCTV-7
+http://69.30.245.50/live/cctv7.m3u8
+#EXTINF:-1 group-title="Guovin直播",CCTV-8
+http://bztv.tvbus.cc:8081/cdnlive/cctv8.m3u8
+#EXTINF:-1 group-title="Guovin直播",CCTV-8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
+#EXTINF:-1 group-title="Guovin直播",CCTV-8
+http://74.91.26.218:82/live/cctv8hd.m3u8
+#EXTINF:-1 group-title="Guovin直播",CCTV-8
+http://207.56.13.146:81/cdnlive/cctv8.m3u8
+#EXTINF:-1 group-title="Guovin直播",CCTV-9
+http://192.151.150.154/live/cctv9hd.m3u8
+#EXTINF:-1 group-title="Guovin直播",CCTV-9
+http://198.204.228.26/live/cctv9hd.m3u8
+#EXTINF:-1 group-title="Guovin直播",CCTV-10
+http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="Guovin直播",CCTV-10
+http://74.91.26.218:82/live/cctv10hd.m3u8
+#EXTINF:-1 group-title="Guovin直播",CCTV-10
+http://204.12.221.218:8181/3m1080p/cctv10.m3u8
+#EXTINF:-1 group-title="Guovin直播",CCTV-10
+http://bztv.tvbus.cc:8081/cdnlive/cctv10.m3u8
+#EXTINF:-1 group-title="Guovin直播",CCTV-11
+http://198.204.228.26/live/cctv11hd.m3u8
+#EXTINF:-1 group-title="Guovin直播",CCTV-11
+http://204.12.221.218:8181/3m1080p/cctv11.m3u8
+#EXTINF:-1 group-title="Guovin直播",CCTV-11
+http://38.75.136.137:98/gslb/dsdqpub/cctv11hd.m3u8?auth=testpub
+#EXTINF:-1 group-title="Guovin直播",CCTV-12
+http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub
+#EXTINF:-1 group-title="Guovin直播",CCTV-12
+http://74.91.26.218:82/live/cctv12hd.m3u8
+#EXTINF:-1 group-title="Guovin直播",CCTV-12
+http://204.12.221.218:8181/3m1080p/cctv12.m3u8
+#EXTINF:-1 group-title="Guovin直播",CCTV-12
+http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="Guovin直播",CCTV-13
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv13hd
+#EXTINF:-1 group-title="Guovin直播",CCTV-13
+http://74.91.26.218:82/live/cctv13hd.m3u8
+#EXTINF:-1 group-title="Guovin直播",CCTV-13
+http://bztv.tvbus.cc:8081/cdnlive/cctv13.m3u8
+#EXTINF:-1 group-title="Guovin直播",三沙卫视
+http://107.150.60.122/live/ssws.m3u8
+#EXTINF:-1 group-title="Guovin直播",三沙卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ssws
+#EXTINF:-1 group-title="Guovin直播",三沙卫视
+http://198.204.228.26/live/ssws.m3u8
+#EXTINF:-1 group-title="Guovin直播",三沙卫视
+http://38.75.136.137:98/gslb/dsdqpub/ssws.m3u8?auth=testpub
+#EXTINF:-1 group-title="Guovin直播",东南卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd
+#EXTINF:-1 group-title="Guovin直播",东南卫视
+http://107.150.60.122/live/dnwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",东南卫视
+http://38.75.136.137:98/gslb/dsdqpub/dnwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="Guovin直播",东南卫视
+http://iptv.huuc.edu.cn/hls/dnhd.m3u8
+#EXTINF:-1 group-title="Guovin直播",东方卫视
+http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="Guovin直播",东方卫视
+http://38.75.136.137:98/gslb/dsdqpub/dfwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="Guovin直播",东方卫视
+http://107.150.60.122/live/dfwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",东方卫视
+https://txmov2.a.kwimgs.com/bs3/video-hls/5219953535631090825_hlsb.m3u8
+#EXTINF:-1 group-title="Guovin直播",云南卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd
+#EXTINF:-1 group-title="Guovin直播",云南卫视
+http://192.151.150.154/live/ynwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",云南卫视
+http://107.150.60.122/live/ynwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",云南卫视
+https://zby.130519.xyz/PLTV/11/224/3221226109/index.m3u8
+#EXTINF:-1 group-title="Guovin直播",内蒙古卫视
+https://live.264788.xyz/channel/neimengguweishi?streamid=81a015dbecf3031d7d847b7a9b059f67&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 group-title="Guovin直播",内蒙古卫视
+https://live.264788.xyz/channel/neimengguweishi?streamid=3e7340acf8869ac1c7dad1bb836dcd35&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 group-title="Guovin直播",内蒙古卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws
+#EXTINF:-1 group-title="Guovin直播",内蒙古卫视
+http://107.150.60.122/live/nmgws.m3u8
+#EXTINF:-1 group-title="Guovin直播",北京卫视
+http://107.150.60.122/live/bjwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",北京卫视
+http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="Guovin直播",北京卫视
+http://104.152.209.49:8181/720p/bjws.m3u8
+#EXTINF:-1 group-title="Guovin直播",吉林卫视
+http://107.150.60.122/live/jlwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",吉林卫视
+http://38.75.136.137:98/gslb/dsdqpub/jlwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="Guovin直播",吉林卫视
+https://zby.130519.xyz/PLTV/11/224/3221226149/index.m3u8
+#EXTINF:-1 group-title="Guovin直播",四川卫视
+https://live.264788.xyz/channel/sichuanweishi4k?streamid=21be5901ee81559c827dc84e46f26452&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 group-title="Guovin直播",四川卫视
+https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 group-title="Guovin直播",四川卫视
+http://38.75.136.137:98/gslb/dsdqpub/scwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="Guovin直播",四川卫视
+http://107.150.60.122/live/scwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",大湾区卫视
+http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub
+#EXTINF:-1 group-title="Guovin直播",天津卫视
+http://107.150.60.122/live/tjwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",天津卫视
+http://iptv.huuc.edu.cn/hls/tjhd.m3u8
+#EXTINF:-1 group-title="Guovin直播",天津卫视
+https://zby.130519.xyz/PLTV/11/224/3221225742/index.m3u8
+#EXTINF:-1 group-title="Guovin直播",天津卫视
+http://[2409:8087:1a01:df::4030]:80/TVOD/88888888/224/3221225972/main.m3u8
+#EXTINF:-1 group-title="Guovin直播",宁夏卫视
+https://live.264788.xyz/channel/ningxiaweishi?streamid=e1236348f815c36a0429357e5b5c5f10&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 group-title="Guovin直播",宁夏卫视
+https://live.264788.xyz/channel/ningxiaweishi?streamid=551474d02bee1c160e1692e22c45ddba&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 group-title="Guovin直播",宁夏卫视
+https://live.264788.xyz/channel/ningxiaweishi?streamid=1b2952717a920173e66d4a348f9dcb5c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 group-title="Guovin直播",宁夏卫视
+http://107.150.60.122/live/nxws.m3u8
+#EXTINF:-1 group-title="Guovin直播",安多卫视
+https://liveout.xntv.tv/a65jur/90p2i1.m3u8?zqing
+#EXTINF:-1 group-title="Guovin直播",安多卫视
+https://liveout.xntv.tv/a65jur/90p2i1.m3u8?zqinghd
+#EXTINF:-1 group-title="Guovin直播",安徽卫视
+http://107.150.60.122/live/ahwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",安徽卫视
+http://104.152.209.49:8181/720p/ahws.m3u8
+#EXTINF:-1 group-title="Guovin直播",安徽卫视
+http://198.204.228.26/live/ahwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",山东卫视
+http://107.150.60.122/live/sdwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",山东卫视
+http://198.204.228.26/live/sdwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",山东卫视
+http://38.75.136.137:98/gslb/dsdqpub/sdwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="Guovin直播",山西卫视
+https://live.264788.xyz/channel/shanxiweishi?streamid=eeb7d60ca6e0db131ea7a092a3cd28d2&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 group-title="Guovin直播",山西卫视
+https://live.264788.xyz/channel/shanxiweishi?streamid=69e002ac7467d661ff7ad0671ed43f16&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 group-title="Guovin直播",山西卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sxwshd
+#EXTINF:-1 group-title="Guovin直播",山西卫视
+http://107.150.60.122/live/sxwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",广东卫视
+https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4
+#EXTINF:-1 group-title="Guovin直播",广东卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdwshd
+#EXTINF:-1 group-title="Guovin直播",广东卫视
+http://107.150.60.122/live/gdwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",广东卫视
+http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="Guovin直播",广西卫视
+http://107.150.60.122/live/gxwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",广西卫视
+http://198.204.228.26/live/gxwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",康巴卫视
+http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227027/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EkHMvBpWz4rccMxNvSRekpQ%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
+#EXTINF:-1 group-title="Guovin直播",新疆卫视
+https://live.264788.xyz/channel/xinjiangweishi?streamid=4f481f56ae39ce5d24203471de9df635&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 group-title="Guovin直播",新疆卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xjws
+#EXTINF:-1 group-title="Guovin直播",新疆卫视
+http://107.150.60.122/live/xjws.m3u8
+#EXTINF:-1 group-title="Guovin直播",新疆卫视
+http://198.204.228.26/live/xjws.m3u8
+#EXTINF:-1 group-title="Guovin直播",江苏卫视
+http://107.150.60.122/live/jswshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",江苏卫视
+http://104.152.209.49:8181/720p/jsws.m3u8
+#EXTINF:-1 group-title="Guovin直播",江苏卫视
+http://38.75.136.137:98/gslb/dsdqpub/jswshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="Guovin直播",江西卫视
+https://live.264788.xyz/channel/jiangxiweishi?streamid=555198f31caa33506ac6abb70d788959&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 group-title="Guovin直播",江西卫视
+http://107.150.60.122/live/jxwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",江西卫视
+http://38.75.136.137:98/gslb/dsdqpub/jxwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="Guovin直播",河北卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hewshd
+#EXTINF:-1 group-title="Guovin直播",河北卫视
+http://120.76.248.139/live/bfgd/4200000108.m3u8
+#EXTINF:-1 group-title="Guovin直播",河北卫视
+http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="Guovin直播",河北卫视
+http://204.12.221.218:8181/3m1080p/hews.m3u8
+#EXTINF:-1 group-title="Guovin直播",河南卫视
+http://107.150.60.122/live/hawshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",河南卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd
+#EXTINF:-1 group-title="Guovin直播",河南卫视
+http://111.59.139.82:11888/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="Guovin直播",河南卫视
+http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="Guovin直播",浙江卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd
+#EXTINF:-1 group-title="Guovin直播",浙江卫视
+http://107.150.60.122/live/zjwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",浙江卫视
+http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="Guovin直播",浙江卫视
+http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
+#EXTINF:-1 group-title="Guovin直播",海南卫视
+http://120.76.248.139/live/bfgd/4200000473.m3u8
+#EXTINF:-1 group-title="Guovin直播",海南卫视
+https://zby.130519.xyz/PLTV/11/224/3221226154/index.m3u8
+#EXTINF:-1 group-title="Guovin直播",海南卫视
+http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227029/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EEuBMjt2kLMD8fAO7QYER7Q%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
+#EXTINF:-1 group-title="Guovin直播",深圳卫视
+http://107.150.60.122/live/szwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",深圳卫视
+http://38.64.72.148:80/hls/modn/list/4007/playlist.m3u8
+#EXTINF:-1 group-title="Guovin直播",深圳卫视
+http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="Guovin直播",深圳卫视
+http://iptv.huuc.edu.cn/hls/szhd.m3u8
+#EXTINF:-1 group-title="Guovin直播",湖北卫视
+http://107.150.60.122/live/hbwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",湖北卫视
+http://iptv.huuc.edu.cn/hls/hbhd.m3u8
+#EXTINF:-1 group-title="Guovin直播",湖北卫视
+https://zby.130519.xyz/PLTV/11/224/3221225729/index.m3u8
+#EXTINF:-1 group-title="Guovin直播",湖南卫视
+https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
+#EXTINF:-1 group-title="Guovin直播",湖南卫视
+http://107.150.60.122/live/hnwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",甘肃卫视
+http://38.75.136.137:98/gslb/dsdqpub/gswshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="Guovin直播",甘肃卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gswshd
+#EXTINF:-1 group-title="Guovin直播",甘肃卫视
+https://zby.130519.xyz/PLTV/11/224/3221226090/index.m3u8
+#EXTINF:-1 group-title="Guovin直播",甘肃卫视
+http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227020/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7Err-CLugPnTcUinEM8JeySg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
+#EXTINF:-1 group-title="Guovin直播",福建海峡卫视
+http://38.64.72.148:80/hls/modn/list/4009/playlist.m3u8
+#EXTINF:-1 group-title="Guovin直播",福建海峡卫视
+http://38.64.72.148:80/hls/modn/list/4009/chunklist0.m3u8
+#EXTINF:-1 group-title="Guovin直播",福建海峡卫视
+http://38.64.72.148/hls/modn/list/4009/playlist.m3u8
+#EXTINF:-1 group-title="Guovin直播",福建海峡卫视
+https://m.italkbbtv.com/live/6a30f74820a80832dc74e2c7
+#EXTINF:-1 group-title="Guovin直播",西藏卫视
+http://107.150.60.122/live/xzws.m3u8
+#EXTINF:-1 group-title="Guovin直播",西藏卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xzws
+#EXTINF:-1 group-title="Guovin直播",西藏卫视
+http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="Guovin直播",西藏卫视
+http://120.76.248.139/live/bfgd/4200000121.m3u8
+#EXTINF:-1 group-title="Guovin直播",贵州卫视
+https://live.264788.xyz/channel/guizhouweishi?streamid=091bd59ea031989839c23459bb8cc9d4&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 group-title="Guovin直播",贵州卫视
+http://107.150.60.122/live/gzwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",贵州卫视
+http://38.75.136.137:98/gslb/dsdqpub/gzwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="Guovin直播",辽宁卫视
+http://107.150.60.122/live/lnwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",辽宁卫视
+http://198.204.228.26/live/lnwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",辽宁卫视
+http://38.75.136.137:98/gslb/dsdqpub/lnwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="Guovin直播",重庆卫视
+http://107.150.60.122/live/cqwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",重庆卫视
+http://iptv.huuc.edu.cn/hls/cqhd.m3u8
+#EXTINF:-1 group-title="Guovin直播",重庆卫视
+https://zby.130519.xyz/PLTV/11/224/3221226171/index.m3u8
+#EXTINF:-1 group-title="Guovin直播",重庆卫视
+http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226963/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EjTXsJprEx2nE38tdvu5lhA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
+#EXTINF:-1 group-title="Guovin直播",陕西农林卫视
+https://live.chinacert.cftest5.cn/cnmg/live/956904896
+#EXTINF:-1 group-title="Guovin直播",陕西卫视
+https://live.264788.xyz/channel/shaanxiweishi?streamid=9dc887dba8ecb4e4143baf4f2373800c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 group-title="Guovin直播",陕西卫视
+http://192.151.150.154/live/snwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",陕西卫视
+http://107.150.60.122/live/snwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",陕西卫视
+http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226999/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EsGLKaSqf0wDZMbAjeQtfyw%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
+#EXTINF:-1 group-title="Guovin直播",青海卫视
+http://107.150.60.122/live/qhws.m3u8
+#EXTINF:-1 group-title="Guovin直播",青海卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws
+#EXTINF:-1 group-title="Guovin直播",青海卫视
+http://120.76.248.139/live/bfgd/4200000111.m3u8
+#EXTINF:-1 group-title="Guovin直播",青海卫视
+https://hls-qhmh.lanzhousobey.cn/qhmh/mhds.m3u8
+#EXTINF:-1 group-title="Guovin直播",黑龙江卫视
+http://107.150.60.122/live/hljwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",黑龙江卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hljwshd
+#EXTINF:-1 group-title="Guovin直播",黑龙江卫视
+http://198.204.228.26/live/hljwshd.m3u8
+#EXTINF:-1 group-title="Guovin直播",黑龙江卫视
+http://120.76.248.139/live/bfgd/4200000095.m3u8
+#EXTINF:-1 group-title="安忆直播",CCTV-1 HD (1080p)
+http://69.30.245.50/live/cctv1.m3u8
+#EXTINF:-1 group-title="安忆直播",CCTV1综合
+http://iptv.acgomo.top//relay/ysp-cctv1.m3u8
+#EXTINF:-1 group-title="安忆直播",CCTV1综合
+http://iptv.acgomo.top//608807420
+#EXTINF:-1 group-title="安忆直播",CCTV-2 (720p)
+http://74.91.26.218:82/live/cctv2hd.m3u8
+#EXTINF:-1 group-title="安忆直播",CCTV2财经
+http://iptv.acgomo.top//relay/ysp-cctv2.m3u8
+#EXTINF:-1 group-title="安忆直播",CCTV2财经
+http://iptv.acgomo.top//631780532
+#EXTINF:-1 group-title="安忆直播",CCTV3综艺
+http://iptv.acgomo.top//relay/ysp-cctv3.m3u8
+#EXTINF:-1 group-title="安忆直播",CCTV3综艺
+http://iptv.acgomo.top//624878271
+#EXTINF:-1 group-title="安忆直播",CCTV-4 America
+https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
+#EXTINF:-1 group-title="安忆直播",CCTV-4 Europe
+https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
+#EXTINF:-1 group-title="安忆直播",CCTV-4K HD (1080p)
+http://198.204.240.250:82/live/cctv4k.m3u8
+#EXTINF:-1 group-title="安忆直播",CCTV4K超高清
+http://iptv.acgomo.top//relay/ysp-cctv4k.m3u8
+#EXTINF:-1 group-title="安忆直播",CCTV4中文国际
+http://iptv.acgomo.top//relay/ysp-cctv4.m3u8
+#EXTINF:-1 group-title="安忆直播",CCTV4中文国际
+http://iptv.acgomo.top//631780421
+#EXTINF:-1 group-title="安忆直播",CCTV4欧洲
+http://iptv.acgomo.top//608807419
+#EXTINF:-1 group-title="安忆直播",CCTV4美洲
+http://iptv.acgomo.top//608807416
+#EXTINF:-1 group-title="安忆直播",CCTV5体育
+http://iptv.acgomo.top//relay/ysp-cctv5.m3u8
+#EXTINF:-1 group-title="安忆直播",CCTV5体育
+http://iptv.acgomo.top//641886683
+#EXTINF:-1 group-title="安忆直播",CCTV-5+ (1080p)
+https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p
+#EXTINF:-1 group-title="安忆直播",CCTV5+体育赛事
+http://iptv.acgomo.top//relay/ysp-cctv5p.m3u8
+#EXTINF:-1 group-title="安忆直播",CCTV5+体育赛事
+http://iptv.acgomo.top//641886773
+#EXTINF:-1 group-title="安忆直播",CCTV6电影
+http://iptv.acgomo.top//relay/ysp-cctv6.m3u8
+#EXTINF:-1 group-title="安忆直播",CCTV6电影
+http://iptv.acgomo.top//624878396
+#EXTINF:-1 group-title="安忆直播",CCTV7国防军事
+http://iptv.acgomo.top//relay/ysp-cctv7.m3u8
+#EXTINF:-1 group-title="安忆直播",CCTV7国防军事
+http://iptv.acgomo.top//673168121
+#EXTINF:-1 group-title="安忆直播",CCTV-8K HD (1080p)
+http://192.151.150.154/live/cctv8k.m3u8
+#EXTINF:-1 group-title="安忆直播",CCTV8K超高清
+http://iptv.acgomo.top//relay/ysp-cctv8k.m3u8
+#EXTINF:-1 group-title="安忆直播",CCTV8电视剧
+http://iptv.acgomo.top//relay/ysp-cctv8.m3u8
+#EXTINF:-1 group-title="安忆直播",CCTV8电视剧
+http://iptv.acgomo.top//624878356
+#EXTINF:-1 group-title="安忆直播",CCTV-9 (576i)
+https://xykt-fix.github.io/Y77.m3u8
+#EXTINF:-1 group-title="安忆直播",CCTV9纪录
+http://iptv.acgomo.top//relay/ysp-cctv9.m3u8
+#EXTINF:-1 group-title="安忆直播",CCTV9纪录
+http://iptv.acgomo.top//673168140
+#EXTINF:-1 group-title="安忆直播",CCTV10科教
+http://iptv.acgomo.top//relay/ysp-cctv10.m3u8
+#EXTINF:-1 group-title="安忆直播",CCTV10科教
+http://iptv.acgomo.top//624878405
+#EXTINF:-1 group-title="安忆直播",CCTV11戏曲
+http://iptv.acgomo.top//relay/ysp-cctv11.m3u8
+#EXTINF:-1 group-title="安忆直播",CCTV11戏曲
+http://iptv.acgomo.top//667987558
+#EXTINF:-1 group-title="安忆直播",CCTV12社会与法
+http://iptv.acgomo.top//relay/ysp-cctv12.m3u8
+#EXTINF:-1 group-title="安忆直播",CCTV12社会与法
+http://iptv.acgomo.top//673168185
+#EXTINF:-1 group-title="安忆直播",CCTV13
+http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
+#EXTINF:-1 group-title="安忆直播",CCTV13新闻
+http://iptv.acgomo.top//relay/ysp-cctv13.m3u8
+#EXTINF:-1 group-title="安忆直播",CCTV13新闻
+http://iptv.acgomo.top//608807423
+#EXTINF:-1 group-title="安忆直播",三沙卫视
+http://iptv.acgomo.top//961023778
+#EXTINF:-1 group-title="安忆直播",三沙卫视
+http://iptv.acgomo.top//hnntv-5
+#EXTINF:-1 group-title="安忆直播",东南卫视
+http://iptv.acgomo.top//relay/ysp-fjdnhz.m3u8
+#EXTINF:-1 group-title="安忆直播",东南卫视
+http://iptv.acgomo.top//849116810
+#EXTINF:-1 group-title="安忆直播",东南卫视
+http://iptv.acgomo.top//relay/fjtv-province-665248966136664064.m3u8
+#EXTINF:-1 group-title="安忆直播",东方卫视
+http://iptv.acgomo.top//relay/ysp-dfws.m3u8
+#EXTINF:-1 group-title="安忆直播",东方卫视
+http://iptv.acgomo.top//651632648
+#EXTINF:-1 group-title="安忆直播",东方卫视
+http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
+#EXTINF:-1 group-title="安忆直播",东方卫视
+http://iptv.acgomo.top//proxy/kankanews-1.m3u8
+#EXTINF:-1 group-title="安忆直播",中国农林卫视
+http://iptv.acgomo.top//956904896
+#EXTINF:-1 group-title="安忆直播",云南卫视
+http://iptv.acgomo.top//relay/ysp-ynws.m3u8
+#EXTINF:-1 group-title="安忆直播",云南卫视
+http://iptv.acgomo.top//proxy/yunnan-satellite.m3u8
+#EXTINF:-1 group-title="安忆直播",兵团卫视
+http://iptv.acgomo.top//956923145
+#EXTINF:-1 group-title="安忆直播",内蒙古卫视
+http://iptv.acgomo.top//relay/ysp-nmgws.m3u8
+#EXTINF:-1 group-title="安忆直播",内蒙古卫视
+http://iptv.acgomo.top//proxy/nmtv-satellite.m3u8
+#EXTINF:-1 group-title="安忆直播",内蒙古蒙古语卫视
+http://iptv.acgomo.top//proxy/nmtv-mongolian-satellite.m3u8
+#EXTINF:-1 group-title="安忆直播",农林卫视
+http://iptv.acgomo.top//relay/shaanxi-nonglin.m3u8
+#EXTINF:-1 group-title="安忆直播",北京卫视
+http://iptv.acgomo.top//relay/ysp-bjws.m3u8
+#EXTINF:-1 group-title="安忆直播",北京卫视
+http://iptv.acgomo.top//630287636
+#EXTINF:-1 group-title="安忆直播",吉林卫视
+http://iptv.acgomo.top//relay/ysp-jlws.m3u8
+#EXTINF:-1 group-title="安忆直播",吉林卫视
+http://iptv.acgomo.top//947472500
+#EXTINF:-1 group-title="安忆直播",吉林卫视
+http://iptv.acgomo.top//proxy/jlntv-satellite.m3u8
+#EXTINF:-1 group-title="安忆直播",四川卫视
+http://iptv.acgomo.top//relay/ysp-scws.m3u8
+#EXTINF:-1 group-title="安忆直播",大湾区卫视
+http://iptv.acgomo.top//608917627
+#EXTINF:-1 group-title="安忆直播",大湾区卫视
+http://iptv.acgomo.top//relay/gdtv-51.m3u8
+#EXTINF:-1 group-title="安忆直播",大湾区卫视（海外版）
+http://iptv.acgomo.top//relay/gdtv-46.m3u8
+#EXTINF:-1 group-title="安忆直播",天津卫视
+http://iptv.acgomo.top//relay/ysp-tjws.m3u8
+#EXTINF:-1 group-title="安忆直播",天津卫视
+http://iptv.acgomo.top//proxy/tianjin-satellite.m3u8
+#EXTINF:-1 group-title="安忆直播",宁夏卫视
+http://iptv.acgomo.top//relay/ysp-nxws.m3u8
+#EXTINF:-1 group-title="安忆直播",宁夏卫视
+http://iptv.acgomo.top//738910535
+#EXTINF:-1 group-title="安忆直播",宁夏卫视
+https://hls.nxhhy.cn/live/nxws1M.m3u8
+#EXTINF:-1 group-title="安忆直播",安徽卫视
+http://iptv.acgomo.top//relay/ysp-ahws.m3u8
+#EXTINF:-1 group-title="安忆直播",安徽卫视
+http://iptv.acgomo.top//proxy/anhui-ahwssx.m3u8
+#EXTINF:-1 group-title="安忆直播",山东卫视
+http://iptv.acgomo.top//relay/ysp-sdws.m3u8
+#EXTINF:-1 group-title="安忆直播",山东卫视
+http://iptv.acgomo.top//iqilu-sdtv
+#EXTINF:-1 group-title="安忆直播",山西卫视
+http://iptv.acgomo.top//relay/ysp-shanxiws2.m3u8
+#EXTINF:-1 group-title="安忆直播",山西卫视
+http://iptv.acgomo.top//relay/shanxi-satellite.m3u8
+#EXTINF:-1 group-title="安忆直播",广东卫视
+http://iptv.acgomo.top//relay/ysp-gdws.m3u8
+#EXTINF:-1 group-title="安忆直播",广东卫视
+http://iptv.acgomo.top//608831231
+#EXTINF:-1 group-title="安忆直播",广东卫视
+http://iptv.acgomo.top//relay/gdtv-43.m3u8
+#EXTINF:-1 group-title="安忆直播",广西卫视
+http://iptv.acgomo.top//relay/ysp-gxws.m3u8
+#EXTINF:-1 group-title="安忆直播",广西卫视
+http://iptv.acgomo.top//proxy/gxtv-gxws.m3u8
+#EXTINF:-1 group-title="安忆直播",延边卫视
+http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#
+#EXTINF:-1 group-title="安忆直播",延边卫视
+http://iptv.acgomo.top//proxy/jlntv-yanbian.m3u8
+#EXTINF:-1 group-title="安忆直播",新疆卫视
+http://iptv.acgomo.top//relay/ysp-xjws.m3u8
+#EXTINF:-1 group-title="安忆直播",新疆卫视
+http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd
+#EXTINF:-1 group-title="安忆直播",新疆卫视
+http://iptv.acgomo.top//relay/xjtv-1.m3u8
+#EXTINF:-1 group-title="安忆直播",江苏卫视
+http://iptv.acgomo.top//relay/ysp-jsws.m3u8
+#EXTINF:-1 group-title="安忆直播",江苏卫视
+http://iptv.acgomo.top//623899368
+#EXTINF:-1 group-title="安忆直播",江苏卫视
+http://iptv.acgomo.top//proxy/jstv-670.m3u8
+#EXTINF:-1 group-title="安忆直播",江苏卫视4K
+http://iptv.acgomo.top//proxy/jstv-676.m3u8
+#EXTINF:-1 group-title="安忆直播",江西卫视
+http://iptv.acgomo.top//relay/ysp-jxws.m3u8
+#EXTINF:-1 group-title="安忆直播",江西卫视
+http://iptv.acgomo.top//783847495
+#EXTINF:-1 group-title="安忆直播",江西卫视
+http://iptv.acgomo.top//proxy/jxntv-satellite.m3u8
+#EXTINF:-1 group-title="安忆直播",河北卫视
+http://iptv.acgomo.top//relay/ysp-hbws2.m3u8
+#EXTINF:-1 group-title="安忆直播",河北卫视
+http://iptv.acgomo.top//962042070
+#EXTINF:-1 group-title="安忆直播",河北卫视
+http://iptv.acgomo.top//relay/hebtv-10524916.m3u8
+#EXTINF:-1 group-title="安忆直播",河南卫视
+http://iptv.acgomo.top//relay/ysp-henanws.m3u8
+#EXTINF:-1 group-title="安忆直播",河南卫视
+http://iptv.acgomo.top//790187291
+#EXTINF:-1 group-title="安忆直播",河南卫视
+http://iptv.acgomo.top//hntv-145
+#EXTINF:-1 group-title="安忆直播",浙江卫视
+http://iptv.acgomo.top//relay/ysp-zjws.m3u8
+#EXTINF:-1 group-title="安忆直播",浙江卫视
+http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8
+#EXTINF:-1 group-title="安忆直播",浙江卫视
+http://iptv.acgomo.top//relay/cztv-101.m3u8
+#EXTINF:-1 group-title="安忆直播",海南卫视
+http://iptv.acgomo.top//relay/ysp-hnws2.m3u8
+#EXTINF:-1 group-title="安忆直播",海南卫视
+http://iptv.acgomo.top//947472502
+#EXTINF:-1 group-title="安忆直播",海南卫视
+http://iptv.acgomo.top//hnntv-13
+#EXTINF:-1 group-title="安忆直播",海峡卫视
+http://iptv.acgomo.top//849119120
+#EXTINF:-1 group-title="安忆直播",海峡卫视
+http://iptv.acgomo.top//relay/fjtv-province-665248523855695872.m3u8
+#EXTINF:-1 group-title="安忆直播",深圳卫视
+http://iptv.acgomo.top//relay/ysp-szws.m3u8
+#EXTINF:-1 group-title="安忆直播",深圳卫视
+http://iptv.acgomo.top//proxy/sztv-7867.m3u8
+#EXTINF:-1 group-title="安忆直播",深圳卫视4K
+http://iptv.acgomo.top//proxy/sztv-24725.m3u8
+#EXTINF:-1 group-title="安忆直播",湖北卫视
+http://iptv.acgomo.top//relay/ysp-hbws.m3u8
+#EXTINF:-1 group-title="安忆直播",湖北卫视
+http://iptv.acgomo.top//947472496
+#EXTINF:-1 group-title="安忆直播",湖北卫视
+http://iptv.acgomo.top//proxy/hbtv-431.m3u8
+#EXTINF:-1 group-title="安忆直播",湖南卫视
+http://iptv.acgomo.top//relay/ysp-hnws.m3u8
+#EXTINF:-1 group-title="安忆直播",湖南卫视
+http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+#EXTINF:-1 group-title="安忆直播",甘肃卫视
+http://iptv.acgomo.top//relay/gansu-1.m3u8
+#EXTINF:-1 group-title="安忆直播",西藏卫视
+http://iptv.acgomo.top//relay/ysp-xzws.m3u8
+#EXTINF:-1 group-title="安忆直播",西藏卫视
+http://iptv.acgomo.top//relay/xizang-satellite.m3u8
+#EXTINF:-1 group-title="安忆直播",西藏藏语卫视
+http://iptv.acgomo.top//relay/xizang-tibetan.m3u8
+#EXTINF:-1 group-title="安忆直播",贵州卫视
+http://iptv.acgomo.top//relay/ysp-gzhws.m3u8
+#EXTINF:-1 group-title="安忆直播",贵州卫视
+http://iptv.acgomo.top//proxy/gzstv-satellite.m3u8
+#EXTINF:-1 group-title="安忆直播",辽宁卫视
+http://iptv.acgomo.top//relay/ysp-lnws.m3u8
+#EXTINF:-1 group-title="安忆直播",辽宁卫视
+http://iptv.acgomo.top//630291707
+#EXTINF:-1 group-title="安忆直播",重庆卫视
+http://iptv.acgomo.top//relay/ysp-cqws.m3u8
+#EXTINF:-1 group-title="安忆直播",重庆卫视
+http://iptv.acgomo.top//738910914
+#EXTINF:-1 group-title="安忆直播",陕西卫视
+http://iptv.acgomo.top//relay/ysp-shanxiws.m3u8
+#EXTINF:-1 group-title="安忆直播",陕西卫视
+http://iptv.acgomo.top//738910838
+#EXTINF:-1 group-title="安忆直播",陕西卫视
+http://iptv.acgomo.top//relay/shaanxi-satellite.m3u8
+#EXTINF:-1 group-title="安忆直播",青海卫视
+http://iptv.acgomo.top//relay/ysp-qhws.m3u8
+#EXTINF:-1 group-title="安忆直播",青海卫视
+http://iptv.acgomo.top//947472506
+#EXTINF:-1 group-title="安忆直播",青海卫视
+http://iptv.acgomo.top//relay/qinghai-qhws.m3u8
+#EXTINF:-1 group-title="安忆直播",黑龙江卫视
+http://iptv.acgomo.top//relay/ysp-hljws.m3u8
+#EXTINF:-1 group-title="安忆直播",黑龙江卫视
+http://iptv.acgomo.top//738906901
+#EXTINF:-1 group-title="安忆直播",黑龙江卫视
+https://idclive.hljtv.com:4430/live/hljws_own.m3u8
