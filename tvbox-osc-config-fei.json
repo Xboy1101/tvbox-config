@@ -1,5 +1,5 @@
 {
- "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a",
+ "spider": "https://iamcy.cc.cd/jar/spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68",
  "sites": [
   {
    "key": "虎牙js",
@@ -362,7 +362,8 @@
    "name": "🐮小白免费分享 • Q群595262500🐮",
    "type": 3,
    "api": "csp_Douban",
-   "searchable": 0
+   "searchable": 0,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "配置中心",
@@ -375,14 +376,16 @@
    "style": {
     "type": "rect",
     "ratio": 1.618
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "豆瓣0909",
    "name": "🔄更新日期•12月9日🔄",
    "type": 3,
    "api": "csp_Douban",
-   "searchable": 0
+   "searchable": 0,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "觅盘",
@@ -392,7 +395,8 @@
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 0,
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "盘搜",
@@ -402,7 +406,8 @@
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 0,
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "bk4k",
@@ -411,7 +416,8 @@
    "api": "csp_BaiKan4K",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 0
+   "filterable": 0,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "bandeng",
@@ -422,7 +428,8 @@
    "quickSearch": 0,
    "filterable": 1,
    "ext": "https://yc.wya6.cn/zhwj/php/bandeng.php",
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "name": "✨咕噜•4K✨",
@@ -431,7 +438,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "key": "gulu"
+   "key": "gulu",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "FishPs",
@@ -441,7 +449,8 @@
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 0,
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "多多4K",
@@ -451,7 +460,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "勾勾4K",
@@ -461,7 +471,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "盘杜比4K",
@@ -474,7 +485,8 @@
    "timeout": 60,
    "ext": {
     "apikey": "sp_6d6115110ba469353b1da7fb6f90b70ca284f63ac84c10dc"
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "DT盘4K",
@@ -484,7 +496,8 @@
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 0,
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "KK盘4K",
@@ -494,7 +507,8 @@
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 0,
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "盘电影4K",
@@ -504,7 +518,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "爱美剧4K",
@@ -514,7 +529,8 @@
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 0,
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "AI4K",
@@ -524,7 +540,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "timeout": 30
+   "timeout": 30,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "指南",
@@ -534,7 +551,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "移动",
@@ -544,7 +562,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "人人",
@@ -554,7 +573,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "找剧4K",
@@ -564,7 +584,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "玩偶哥哥4K",
@@ -578,7 +599,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.433
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "花卷4K",
@@ -593,7 +615,8 @@
      "https://www.hjzhencai.top"
     ]
    },
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "木偶4K",
@@ -608,7 +631,8 @@
      "http://123.666291.xyz/"
     ]
    },
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "虎斑4K",
@@ -624,7 +648,8 @@
      "http://38.76.197.172:16969/"
     ]
    },
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "傻样4K",
@@ -640,7 +665,8 @@
      "http://38.76.197.172:12521/"
     ]
    },
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "双星4K",
@@ -650,7 +676,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "影探4K",
@@ -665,7 +692,8 @@
      "https://www.maihaolian.com"
     ]
    },
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "剧下饭4K",
@@ -680,7 +708,8 @@
      "http://manian.juxiafan.com"
     ]
    },
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "河豚4K",
@@ -695,7 +724,8 @@
      "http://43.241.18.119:18004"
     ]
    },
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "片帝4K",
@@ -710,7 +740,8 @@
      "https://dongpian1.com"
     ]
    },
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "苹果4K",
@@ -734,7 +765,8 @@
     "decrypt": "1",
     "danmu": true,
     "danmu_api": "https://dm.211.li/nonay"
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "爱盼",
@@ -744,7 +776,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "枫叶1080",
@@ -755,7 +788,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 60,
-   "ext": "https://www.vip1949.com/"
+   "ext": "https://www.vip1949.com/",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "海外1080",
@@ -766,7 +800,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 60,
-   "ext": "https://yvyeigh.com"
+   "ext": "https://yvyeigh.com",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "半日1080",
@@ -784,7 +819,8 @@
     "package": "com.yf.lelian",
     "buildNumber": "2001",
     "buildSignature": "A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC"
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "剧圈1080",
@@ -803,7 +839,8 @@
     "package": "com.qingtangxiaozhuan.xyz",
     "buildNumber": "2002",
     "buildSignature": "054FA8DDA4319C6B6A9B954CA5777541C993F00B1B0BD4394F7EDE48184C4594"
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "韩剧1080",
@@ -843,7 +880,8 @@
     "播放链接": "href=\"&&\"",
     "播放剧集链接前缀": "https://www.hanjug.com",
     "请求头": "User-Agent$MOBILE_UA"
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "师兄1080",
@@ -854,7 +892,8 @@
    "quickSearch": 0,
    "filterable": 0,
    "timeout": 60,
-   "ext": ""
+   "ext": "",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "MovTimes",
@@ -863,7 +902,8 @@
    "api": "csp_MovTimes",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 0
+   "filterable": 0,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "5551080",
@@ -873,7 +913,8 @@
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 0,
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "Mt1080",
@@ -883,7 +924,8 @@
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 0,
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "Br1080",
@@ -893,7 +935,8 @@
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 0,
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "Cz1080",
@@ -903,7 +946,8 @@
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 0,
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "魔方",
@@ -917,7 +961,8 @@
     "url": "https://www.douy32mf.top",
     "dataKey": "1234567887654321",
     "dataIv": "1234567887654321"
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "茉莉",
@@ -931,7 +976,8 @@
     "url": "http://103.236.72.182:3688",
     "dataKey": "88689667dce61725",
     "dataIv": "88689667dce61725"
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "映潮APP",
@@ -945,7 +991,8 @@
     "url": "http://v.rbotv.cn",
     "site": "http://v.rbotv.cn",
     "danmu": true
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "奴娜影视",
@@ -954,7 +1001,8 @@
    "api": "csp_AppYsV2",
    "searchable": 1,
    "quickSearch": 1,
-   "ext": "https://www.nntv.in/api.php/v1.vod"
+   "ext": "https://www.nntv.in/api.php/v1.vod",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "随机美女",
@@ -963,7 +1011,8 @@
    "api": "csp_Shuaya",
    "searchable": 0,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "csp_XYQHiker_短剧五五",
@@ -981,35 +1030,40 @@
    "name": "🐱七猫 • 短剧🐱",
    "type": 3,
    "api": "csp_ShortQimao",
-   "genre": "shortdrama"
+   "genre": "shortdrama",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "河马短剧",
    "name": "🦛河马 • 短剧🦛",
    "type": 3,
    "api": "csp_ShortHema",
-   "genre": "shortdrama"
+   "genre": "shortdrama",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "围观短剧",
    "name": "👀围观 • 短剧👀",
    "type": 3,
    "api": "csp_ShortWeiguan",
-   "genre": "shortdrama"
+   "genre": "shortdrama",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "好看短剧",
    "name": "✨好看 • 短剧✨",
    "type": 3,
    "api": "csp_ShortHaokan",
-   "genre": "shortdrama"
+   "genre": "shortdrama",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "星芽短剧",
    "name": "🌠星芽 • 短剧🌠",
    "type": 3,
    "api": "csp_ShortXingya",
-   "genre": "shortdrama"
+   "genre": "shortdrama",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "果果短剧",
@@ -1022,7 +1076,8 @@
     "分类": "重生$1#穿越$2#爽剧$3#言情$4#都市$5#古装$6#悬疑$7#剧情$8",
     "分类url": "https://www.mochadj.com/i/{cateId}-{catePg}.html"
    },
-   "genre": "shortdrama"
+   "genre": "shortdrama",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "即刻4K",
@@ -1032,7 +1087,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "咕咕动漫",
@@ -1044,7 +1100,8 @@
     "url": "https://www.gugu3.com",
     "dataKey": "nKfZ8KX6JTNWRzTD",
     "dataIv": "nKfZ8KX6JTNWRzTD"
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "稀饭动漫",
@@ -1058,7 +1115,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.433
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "稀饭next",
@@ -1072,7 +1130,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.433
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "樱花动漫",
@@ -1087,7 +1146,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.433
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "叽哔动漫",
@@ -1102,7 +1162,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.433
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "番茄动漫",
@@ -1117,7 +1178,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.433
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "wedm",
@@ -1132,7 +1194,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.433
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "海星动漫",
@@ -1147,7 +1210,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.433
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "csp_XYQHiker_去看吧动漫",
@@ -1158,7 +1222,7 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/%E5%8E%BB%E7%9C%8B%E5%90%A7%E5%8A%A8%E6%BC%AB.json",
-   "jar": ""
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "巴士动漫",
@@ -1176,7 +1240,8 @@
     "图片": "data-bg=\"&&\"",
     "搜索url": "https://dmbus.cc/s----------.html?wd={wd}",
     "倒序": "1"
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "美剧迷",
@@ -1185,7 +1250,8 @@
    "api": "csp_MeijuMi",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "迅雷吧",
@@ -1195,7 +1261,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": "https://xunlei8.me"
+   "ext": "https://xunlei8.me",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "阿里云盘",
@@ -1208,7 +1275,8 @@
    "style": {
     "type": "list",
     "ratio": 1.433
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "夸克网盘",
@@ -1221,7 +1289,8 @@
    "style": {
     "type": "list",
     "ratio": 1.433
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "UC网盘",
@@ -1234,7 +1303,8 @@
    "style": {
     "type": "list",
     "ratio": 1.433
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "百度网盘",
@@ -1247,7 +1317,8 @@
    "style": {
     "type": "list",
     "ratio": 1.433
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "迅雷云盘",
@@ -1260,7 +1331,8 @@
    "style": {
     "type": "list",
     "ratio": 1.433
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "光鸭云盘",
@@ -1273,7 +1345,8 @@
    "style": {
     "type": "list",
     "ratio": 1.433
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "天翼云盘",
@@ -1286,7 +1359,8 @@
    "style": {
     "type": "list",
     "ratio": 1.433
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "123云盘",
@@ -1299,7 +1373,8 @@
    "style": {
     "type": "list",
     "ratio": 1.433
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "百酷",
@@ -1309,7 +1384,8 @@
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 0,
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "酷乐",
@@ -1319,7 +1395,8 @@
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 0,
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "鬼鬼",
@@ -1329,7 +1406,8 @@
    "searchable": 1,
    "quickSearch": 0,
    "filterable": 0,
-   "timeout": 60
+   "timeout": 60,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "呦呦DJ",
@@ -1341,7 +1419,8 @@
    "changeable": 0,
    "style": {
     "type": "list"
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "蜻蜓FM",
@@ -1353,7 +1432,8 @@
    "changeable": 0,
    "style": {
     "type": "list"
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "世界听书",
@@ -1365,7 +1445,8 @@
    "changeable": 0,
    "style": {
     "type": "list"
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "堇夏听书",
@@ -1378,7 +1459,8 @@
    "ext": "https://m.ting15.com",
    "style": {
     "type": "list"
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "博看听书",
@@ -1390,7 +1472,8 @@
    "changeable": 0,
    "style": {
     "type": "list"
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "戏曲多多",
@@ -1402,7 +1485,8 @@
    "changeable": 0,
    "style": {
     "type": "list"
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "童趣",
@@ -1415,7 +1499,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.618
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "兔小贝",
@@ -1428,7 +1513,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.618
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "贝乐虎",
@@ -1441,21 +1527,24 @@
    "style": {
     "type": "rect",
     "ratio": 1.618
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "酷狗音乐",
    "name": "🎵酷狗 • 音乐🎵",
    "type": 3,
    "api": "csp_Kugou",
-   "searchable": 0
+   "searchable": 0,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "酷我音乐",
    "name": "🎵酷我 • 音乐🎵",
    "type": 3,
    "api": "csp_Kuwo",
-   "searchable": 0
+   "searchable": 0,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "急救教学",
@@ -1469,7 +1558,8 @@
     "type": "rect",
     "ratio": 3.8
    },
-   "gridview": "0-0-4.1"
+   "gridview": "0-0-4.1",
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "养生堂",
@@ -1482,7 +1572,8 @@
    "style": {
     "type": "rect",
     "ratio": 1.618
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "看球体育",
@@ -1495,7 +1586,8 @@
    "ext": "http://www.88kanqiu.one",
    "style": {
     "type": "list"
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "瓜子体育",
@@ -1507,7 +1599,8 @@
    "changeable": 0,
    "style": {
     "type": "list"
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "咖啡体育",
@@ -1519,7 +1612,8 @@
    "changeable": 0,
    "style": {
     "type": "list"
-   }
+   },
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "push_agent",
@@ -1528,7 +1622,8 @@
    "api": "csp_Push",
    "searchable": 0,
    "filterable": 0,
-   "changeable": 0
+   "changeable": 0,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/jar/666.jar;md5;b40e64101c0c401fe4f9c1b3dd27222a"
   },
   {
    "key": "cy_douban_search",
@@ -2654,8 +2749,8 @@
   "douyin"
  ],
  "wallpaper": "https://动态壁纸.饭.eu.org/",
- "version": "20261225-cy3",
- "updated_at": "2026-12-25 15:35",
+ "version": "20261225-cy4",
+ "updated_at": "2026-12-25 15:38",
  "rules": [
   {
    "name": "农民",
