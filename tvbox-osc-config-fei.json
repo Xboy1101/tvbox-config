@@ -1,16 +1,16 @@
 {
- "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d",
+ "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68",
  "sites": [
   {
-   "key": "cy_douban_search",
-   "name": "初忆┃豆瓣搜索",
+   "key": "cy_fourkmp",
+   "name": "初忆┃4KMP",
    "type": 3,
-   "api": "csp_DoubanSearch",
-   "group": "预告",
-   "searchable": 0,
-   "quickSearch": 0,
+   "api": "csp_FourKMP",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_douban",
@@ -21,18 +21,7 @@
    "searchable": 0,
    "quickSearch": 0,
    "filterable": 0,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
-  },
-  {
-   "key": "cy_fourkmp",
-   "name": "初忆┃4KMP",
-   "type": 3,
-   "api": "csp_FourKMP",
-   "group": "4K",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_sikv4k",
@@ -43,7 +32,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_mino",
@@ -54,7 +43,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_gulu",
@@ -65,7 +54,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_hetun",
@@ -76,7 +65,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_mofang4k",
@@ -87,7 +76,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_piandi",
@@ -98,7 +87,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_yidong4k",
@@ -109,7 +98,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_tiantang",
@@ -120,7 +109,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_banyue4k",
@@ -131,7 +120,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_miaokan4k",
@@ -142,7 +131,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_kakayingshi",
@@ -153,7 +142,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_huayi",
@@ -164,7 +153,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_juzhi",
@@ -175,7 +164,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_bubu",
@@ -186,7 +175,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_emby",
@@ -197,7 +186,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_duoduo",
@@ -208,7 +197,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_yezi",
@@ -219,7 +208,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_pomo4k",
@@ -230,7 +219,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_kishuto",
@@ -241,7 +230,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_wupingtai",
@@ -252,7 +241,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_fengye",
@@ -263,7 +252,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_bdys",
@@ -274,7 +263,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_qiyou",
@@ -285,7 +274,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_didahd",
@@ -296,7 +285,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_dmxq",
@@ -307,7 +296,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_ncat",
@@ -318,7 +307,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_wasu",
@@ -329,7 +318,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_zyt",
@@ -340,7 +329,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_xin6v",
@@ -351,7 +340,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_jisuzhuiju",
@@ -362,7 +351,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_hanjutv",
@@ -373,7 +362,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_dushe",
@@ -384,7 +373,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_zip0",
@@ -395,7 +384,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_kankanya",
@@ -406,7 +395,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_hellosht",
@@ -417,7 +406,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_y5",
@@ -428,7 +417,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_dsx",
@@ -439,7 +428,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_daishu",
@@ -450,7 +439,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_dbku",
@@ -461,7 +450,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_hqdianbo",
@@ -472,7 +461,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_gz",
@@ -483,7 +472,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_jianpian",
@@ -494,7 +483,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_jbd",
@@ -505,7 +494,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_kanju",
@@ -516,7 +505,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_kanjume",
@@ -527,7 +516,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_luoxue",
@@ -538,7 +527,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_nfgc",
@@ -549,7 +538,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_nongmin",
@@ -560,7 +549,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_qiwei",
@@ -571,7 +560,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_rebo",
@@ -582,7 +571,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_jumi",
@@ -593,7 +582,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_rejutv",
@@ -604,7 +593,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_saohuo",
@@ -615,7 +604,7 @@
    "searchable": 0,
    "quickSearch": 0,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_souju",
@@ -626,7 +615,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_tegou",
@@ -637,7 +626,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_wangfei",
@@ -648,7 +637,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_xiaolu",
@@ -659,7 +648,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_xiaoji",
@@ -670,7 +659,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_xpg",
@@ -681,7 +670,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_xinshixun",
@@ -693,7 +682,7 @@
    "filter": null,
    "group": "影视",
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_yingxiang",
@@ -704,7 +693,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_yutang",
@@ -715,7 +704,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_yunbo808",
@@ -726,7 +715,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_zjdr",
@@ -737,7 +726,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_jqq",
@@ -748,7 +737,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_hhk4k",
@@ -759,7 +748,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_hudie",
@@ -770,7 +759,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_moviehunter",
@@ -781,7 +770,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_ysdq",
@@ -792,7 +781,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_tvb",
@@ -803,7 +792,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_hongguo",
@@ -814,7 +803,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_hongguo_bak",
@@ -825,7 +814,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_agekkk",
@@ -836,7 +825,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_girigiri",
@@ -847,7 +836,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_mifun",
@@ -858,7 +847,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_dmbs",
@@ -869,7 +858,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_dmghg",
@@ -880,7 +869,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_xifan",
@@ -891,7 +880,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_jcy",
@@ -902,7 +891,7 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/b2b28b630a9157e60f7a3eaeff4a797923ec0759/jar/cy-spider-nopopup.jar;md5;102ca8c5577d3e925ad83ee9f5b2742d"
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "cy_kafei",
@@ -923,6 +912,17 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
+  },
+  {
+   "key": "cy_douban_search",
+   "name": "初忆┃豆瓣搜索",
+   "type": 3,
+   "api": "csp_DoubanSearch",
+   "group": "预告",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 1,
+   "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/Xboy1101/tvbox-config/9cd3a15b72920e4ceb2996ba39572fe962b7e9f2/jar/cy-spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68"
   },
   {
    "key": "虎牙js",
@@ -2538,8 +2538,8 @@
   "douyin"
  ],
  "wallpaper": "https://动态壁纸.饭.eu.org/",
- "version": "20270102-cyfront-nopan",
- "updated_at": "2027-01-02 13:32",
+ "version": "20270102-cyfront-origjar",
+ "updated_at": "2027-01-02 13:55",
  "rules": [
   {
    "name": "农民",
